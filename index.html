@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d25">
+  <meta name="description" content="A little universe made for you. Our letters unlock on December 27, 2026 at midnight Philippine time.">
+  <title>Our Little Universe ✦</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="nebula nebula-one"></div><div class="nebula nebula-two"></div>
+    <div class="stars" id="stars"></div><div class="shooting-star"></div>
+  </div>
+
+  <main>
+    <section class="screen intro-screen active" id="intro">
+      <div class="tiny-label">A LITTLE UNIVERSE, MADE FOR YOU</div>
+      <div class="planet-orbit intro-orbit"><div class="planet">✦</div><span class="orbit-dot"></span></div>
+      <p class="eyebrow">TO MY FAVORITE PERSON</p>
+      <h1>Welcome to<br><em>Our Little Universe</em></h1>
+      <p class="intro-copy">Somewhere among all the stars, there's a little place that belongs to us.</p>
+      <button class="primary-btn" id="beginBtn">Enter our universe <span>↗</span></button>
+      <p class="micro-copy">For Baby, beb, love, zel · Our 2nd monthsary</p>
+    </section>
+
+    <section class="screen journey-screen" id="journey">
+      <header class="section-head">
+        <p class="eyebrow">A LITTLE SURPRISE IS WAITING</p>
+        <h2>Our own little <em>galaxy</em></h2>
+        <p>Explore the planets, collect stardust, and watch the countdown. Your letters are sealed until December 27.</p>
+      </header>
+
+      <section class="countdown-card" aria-live="polite">
+        <p class="eyebrow">THE LETTERS OPEN IN</p>
+        <div class="countdown" id="countdown">
+          <div><strong id="days">--</strong><span>DAYS</span></div>
+          <b>:</b><div><strong id="hours">--</strong><span>HOURS</span></div>
+          <b>:</b><div><strong id="minutes">--</strong><span>MINUTES</span></div>
+          <b>:</b><div><strong id="seconds">--</strong><span>SECONDS</span></div>
+        </div>
+        <p class="countdown-note" id="countdownNote">December 27, 2026 · 12:00 AM (Philippine time)</p>
+      </section>
+
+      <div class="progress-wrap">
+        <div class="progress-meta"><span>STARDUST COLLECTED</span><strong id="progressText">0 / 3</strong></div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <div class="planet-grid">
+        <button class="planet-card" data-planet="moments">
+          <span class="planet-art planet-pink">♡</span>
+          <span class="planet-title">Planet of Moments</span>
+          <span class="planet-sub">A little reminder</span>
+          <span class="planet-status" id="status-moments">Tap to explore ✦</span>
+        </button>
+        <button class="planet-card" data-planet="reasons">
+          <span class="planet-art planet-blue">✧</span>
+          <span class="planet-title">Planet of Reasons</span>
+          <span class="planet-sub">A few things I adore</span>
+          <span class="planet-status" id="status-reasons">Tap to explore ✦</span>
+        </button>
+        <button class="planet-card" data-planet="wish">
+          <span class="planet-art planet-gold">☾</span>
+          <span class="planet-title">Planet of Wishes</span>
+          <span class="planet-sub">A wish for us</span>
+          <span class="planet-status" id="status-wish">Tap to explore ✦</span>
+        </button>
+      </div>
+
+      <div class="surprise-panel" id="surprisePanel" aria-live="polite">
+        <div class="panel-icon" id="panelIcon">✦</div>
+        <p class="eyebrow" id="panelEyebrow">A MESSAGE FROM THE STARS</p>
+        <h3 id="panelTitle">Choose a planet</h3>
+        <p id="panelText">Each little world has something waiting for you.</p>
+        <button class="text-btn" id="collectBtn" hidden>Collect stardust +1 ✦</button>
+      </div>
+
+      <div class="constellation-box">
+        <div>
+          <p class="eyebrow">A TINY CONSTELLATION</p>
+          <h3>Three stars, one little story.</h3>
+          <p>Collect all three stars while you wait for your letters.</p>
+        </div>
+        <div class="constellation"><span id="constellation1">☆</span><span id="constellation2">☆</span><span id="constellation3">☆</span></div>
+      </div>
+
+
+
+      <section class="memory-section" aria-label="Our memories">
+        <header class="memory-heading">
+          <p class="eyebrow">A LITTLE COLLECTION OF US</p>
+          <h2>Our <em>favorite memories</em></h2>
+          <p>Every picture holds a little piece of our story. ♡</p>
+        </header>
+        <div class="memory-grid">
+          <button class="memory-card" data-photo="assets/memory-01.jpg" data-caption="A little moment with my favorite people."><img src="assets/memory-01.jpg" alt="A fun photo with friends" loading="lazy"><span>A little moment ♡</span></button>
+          <button class="memory-card" data-photo="assets/memory-02.jpg" data-caption="One of the many memories I want to keep."><img src="assets/memory-02.jpg" alt="A mirror photo together" loading="lazy"><span>One to remember ✦</span></button>
+          <button class="memory-card" data-photo="assets/memory-03.jpg" data-caption="Tiny snapshots, big memories."><img src="assets/memory-03.jpg" alt="Photo booth picture strip" loading="lazy"><span>Snapshots of us</span></button>
+          <button class="memory-card" data-photo="assets/memory-04.jpg" data-caption="A simple photo that means so much."><img src="assets/memory-04.jpg" alt="A photo together" loading="lazy"><span>Just us ♡</span></button>
+          <button class="memory-card" data-photo="assets/memory-05.jpg" data-caption="A memory worth keeping close."><img src="assets/memory-05.jpg" alt="A sweet illustrated photo booth memory" loading="lazy"><span>Close to my heart</span></button>
+          <button class="memory-card" data-photo="assets/memory-06.jpg" data-caption="A little pose, a lovely memory."><img src="assets/memory-06.jpg" alt="A playful photo booth pose" loading="lazy"><span>Our silly side</span></button>
+          <button class="memory-card" data-photo="assets/memory-07.jpg" data-caption="A moment I can look back on and smile."><img src="assets/memory-07.jpg" alt="A framed photo booth memory" loading="lazy"><span>Forever a favorite</span></button>
+          <button class="memory-card" data-photo="assets/memory-08.jpg" data-caption="Another little star in our story."><img src="assets/memory-08.jpg" alt="Another photo booth memory" loading="lazy"><span>Another little star</span></button>
+          <button class="memory-card" data-photo="assets/memory-09.jpg" data-caption="Here's to more memories together."><img src="assets/memory-09.jpg" alt="A memory together at an arcade" loading="lazy"><span>More moments ahead ✧</span></button>
+        </div>
+      </section>
+      <div class="photo-viewer" id="photoViewer" aria-hidden="true">
+        <button class="photo-close" id="photoClose" aria-label="Close photo">×</button>
+        <img id="expandedPhoto" src="" alt="Expanded memory">
+        <p id="photoCaption"></p>
+      </div>
+
+      <section class="sealed-letters" id="sealedLetters">
+        <div class="sealed-icon">✉</div>
+        <div class="sealed-copy">
+          <p class="eyebrow">A MESSAGE JUST FOR YOU</p>
+          <h3>Three little letters</h3>
+          <p>They're written and waiting. But some words are worth waiting for.</p>
+        </div>
+        <div class="sealed-lock">🔒</div>
+        <button class="letter-unlock" id="letterBtn" disabled>
+          <span class="lock-icon" id="lockIcon">🔒</span>
+          <span><strong id="letterButtonTitle">Letters are still sealed</strong><small id="letterHint">Come back on December 27 to open them</small></span>
+          <span class="unlock-arrow">→</span>
+        </button>
+      </section>
+      <footer>Made with a little stardust, just for you ♡</footer>
+    </section>
+
+    <section class="screen letter-screen" id="letterScreen">
+      <button class="back-btn" id="backBtn">← Back to our universe</button>
+      <div class="letter-stars">✦　✧　⋆　✧　✦</div>
+      <p class="eyebrow">THE WAIT IS OVER</p>
+      <h2 class="letters-heading">Your letters have <em>arrived</em></h2>
+      <p class="letters-intro">Open them one by one. Every word was saved for this day.</p>
+      <div class="letter-tabs">
+        <button class="letter-tab active" data-letter="0">01 · For you</button>
+        <button class="letter-tab" data-letter="1">02 · Thank you</button>
+        <button class="letter-tab" data-letter="2">03 · Our future</button>
+      </div>
+      <article class="letter-card">
+        <div class="wax-seal">♡</div>
+        <p class="eyebrow" id="letterEyebrow">A LETTER FROM MY HEART</p>
+        <h3 id="letterTitle">To my Baby,</h3>
+        <div class="letter-body" id="letterBody"></div>
+        <div class="letter-footer">OUR LITTLE UNIVERSE · TWO MONTHS AND COUNTING</div>
+      </article>
+      <p class="ending-line">Out of all the stars, I'm glad our paths crossed. ✦</p>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
